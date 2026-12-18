@@ -1,0 +1,166 @@
+{
+  "run_type": "benchmark_A_B_C_D",
+  "environment": {
+    "timestamp_utc": "2026-11-27T15:33:38+00:00",
+    "python_version": "3.10.12",
+    "platform": "Linux-5.15.0-198-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.9",
+      "qiskit": "2.6.2",
+      "qiskit-aer": "0.17.2",
+      "pytest": "8.3.5"
+    }
+  },
+  "base_seed": 42,
+  "repeats_by_experiment": {
+    "A": 3,
+    "B": 3,
+    "C": 3,
+    "D": 2
+  },
+  "experiments_executed": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "config_path": "configs/default.json",
+  "config": {
+    "name": "robot-quantum-demo default configuration",
+    "seed": 42,
+    "instance": "data/example_3x3.json",
+    "penalty": 20.0,
+    "output": {
+      "raw": "results/raw",
+      "figures": "results/figures",
+      "reports": "results/reports"
+    },
+    "resource_limits": {
+      "max_qubits": 16,
+      "max_brute_force_variables": 16,
+      "n5_skipped": true,
+      "n5_skip_reason": "n=5 requires 25 qubits (2^25 = 33,554,432 statevector amplitudes, about 512 MiB for complex128) and 100 ZZ interactions per QAOA layer. This exceeds the configured 16-qubit statevector cap, so no n=5 quantum result is reported."
+    },
+    "classic": {
+      "sa_iterations": 5000,
+      "sa_restarts": 1
+    },
+    "experiment_A": {
+      "enabled": true,
+      "penalty": 20.0,
+      "solvers": [
+        "brute_force",
+        "hungarian",
+        "simulated_annealing",
+        "qaoa"
+      ],
+      "qaoa": {
+        "p": 1,
+        "shots": 1024,
+        "maxiter": 40
+      },
+      "verify_all_states": 512
+    },
+    "experiment_B": {
+      "enabled": true,
+      "penalties": [
+        0.1,
+        1.0,
+        5.0,
+        20.0,
+        100.0
+      ],
+      "repeats": 3,
+      "solvers": [
+        "brute_force",
+        "hungarian",
+        "simulated_annealing",
+        "qaoa"
+      ],
+      "qaoa": {
+        "p": 1,
+        "shots": 1024,
+        "maxiter": 30
+      }
+    },
+    "experiment_C": {
+      "enabled": true,
+      "sizes": [
+        2,
+        3,
+        4
+      ],
+      "repeats": 3,
+      "instance_seed": 2024,
+      "cost_low": 1,
+      "cost_high": 10,
+      "penalty": 20.0,
+      "solvers": [
+        "brute_force",
+        "hungarian",
+        "simulated_annealing",
+        "qaoa"
+      ],
+      "qaoa": {
+        "p": 2,
+        "shots": 2048,
+        "maxiter": 40
+      }
+    },
+    "experiment_D": {
+      "enabled": true,
+      "p_values": [
+        1,
+        2
+      ],
+      "shots_values": [
+        256,
+        1024,
+        4096
+      ],
+      "repeats": 2,
+      "penalty": 20.0,
+      "qaoa_maxiter": 40
+    }
+  },
+  "derived_seed_rule": "seed = base_seed + 1000*repeat + (7 if solver == 'qaoa' else 0)",
+  "elapsed_seconds": 27.787381878000815,
+  "n_runs_by_experiment": {
+    "A": 8,
+    "B": 40,
+    "C": 24,
+    "D": 12
+  },
+  "skips": [
+    {
+      "experiment": "C",
+      "setting": "n=5",
+      "solvers": [
+        "brute_force",
+        "hungarian",
+        "simulated_annealing",
+        "qaoa"
+      ],
+      "reason": "n=5 requires 25 qubits (2^25 = 33,554,432 statevector amplitudes, about 512 MiB for complex128) and 100 ZZ interactions per QAOA layer. This exceeds the configured 16-qubit statevector cap, so no n=5 quantum result is reported."
+    }
+  ],
+  "output_files": [
+    "results/raw/benchmark.log",
+    "results/raw/demo_run.json",
+    "results/raw/experiment_A.csv",
+    "results/raw/experiment_A_summary.csv",
+    "results/raw/experiment_A_verification.json",
+    "results/raw/experiment_B.csv",
+    "results/raw/experiment_B_summary.csv",
+    "results/raw/experiment_C.csv",
+    "results/raw/experiment_C_summary.csv",
+    "results/raw/experiment_D.csv",
+    "results/raw/experiment_D_summary.csv",
+    "results/raw/pip_freeze.txt",
+    "results/raw/qaoa_runs.json",
+    "results/raw/resource_skips.json",
+    "results/raw/run_manifest.json"
+  ]
+}

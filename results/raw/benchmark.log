@@ -1,0 +1,96 @@
+2026-11-27 15:33:10,857 | INFO    | Starting benchmark | experiments=A,B,C,D | base_seed=42 | repeats={'A': 3, 'B': 3, 'C': 3, 'D': 2}
+2026-11-27 15:33:10,857 | INFO    | === Experiment A ===
+2026-11-27 15:33:10,875 | INFO    | A | energy identity errors: QUBO=0 Ising=0 over 512 states
+2026-11-27 15:33:10,876 | INFO    | A | A=20                         | brute_force          | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:10,876 | INFO    | A | A=20                         | hungarian            | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:11,070 | INFO    | A | A=20                         | simulated_annealing  | r=0 | feasible=True  | cost=6       | t=0.194s
+2026-11-27 15:33:11,256 | INFO    | A | A=20                         | simulated_annealing  | r=1 | feasible=True  | cost=6       | t=0.186s
+2026-11-27 15:33:11,442 | INFO    | A | A=20                         | simulated_annealing  | r=2 | feasible=True  | cost=6       | t=0.185s
+2026-11-27 15:33:11,684 | INFO    | A | A=20                         | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.242s
+2026-11-27 15:33:11,922 | INFO    | A | A=20                         | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.238s
+2026-11-27 15:33:12,161 | INFO    | A | A=20                         | qaoa                 | r=2 | feasible=True  | cost=6       | t=0.239s
+2026-11-27 15:33:12,161 | INFO    | === Experiment B ===
+2026-11-27 15:33:12,163 | INFO    | B | A=0.1                        | brute_force          | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:12,163 | INFO    | B | A=0.1                        | hungarian            | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:12,292 | INFO    | B | A=0.1                        | simulated_annealing  | r=0 | feasible=False | cost=n/a     | t=0.129s
+2026-11-27 15:33:12,419 | INFO    | B | A=0.1                        | simulated_annealing  | r=1 | feasible=False | cost=n/a     | t=0.127s
+2026-11-27 15:33:12,548 | INFO    | B | A=0.1                        | simulated_annealing  | r=2 | feasible=False | cost=n/a     | t=0.128s
+2026-11-27 15:33:12,746 | INFO    | B | A=0.1                        | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.198s
+2026-11-27 15:33:12,945 | INFO    | B | A=0.1                        | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.198s
+2026-11-27 15:33:13,149 | INFO    | B | A=0.1                        | qaoa                 | r=2 | feasible=True  | cost=6       | t=0.203s
+2026-11-27 15:33:13,150 | INFO    | B | A=1                          | brute_force          | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:13,150 | INFO    | B | A=1                          | hungarian            | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:13,284 | INFO    | B | A=1                          | simulated_annealing  | r=0 | feasible=False | cost=n/a     | t=0.133s
+2026-11-27 15:33:13,411 | INFO    | B | A=1                          | simulated_annealing  | r=1 | feasible=False | cost=n/a     | t=0.128s
+2026-11-27 15:33:13,543 | INFO    | B | A=1                          | simulated_annealing  | r=2 | feasible=False | cost=n/a     | t=0.131s
+2026-11-27 15:33:13,741 | INFO    | B | A=1                          | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.198s
+2026-11-27 15:33:13,939 | INFO    | B | A=1                          | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.197s
+2026-11-27 15:33:14,151 | INFO    | B | A=1                          | qaoa                 | r=2 | feasible=True  | cost=6       | t=0.212s
+2026-11-27 15:33:14,152 | INFO    | B | A=5                          | brute_force          | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:14,153 | INFO    | B | A=5                          | hungarian            | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:14,338 | INFO    | B | A=5                          | simulated_annealing  | r=0 | feasible=True  | cost=6       | t=0.185s
+2026-11-27 15:33:14,526 | INFO    | B | A=5                          | simulated_annealing  | r=1 | feasible=True  | cost=6       | t=0.188s
+2026-11-27 15:33:14,710 | INFO    | B | A=5                          | simulated_annealing  | r=2 | feasible=True  | cost=6       | t=0.184s
+2026-11-27 15:33:14,914 | INFO    | B | A=5                          | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.204s
+2026-11-27 15:33:15,122 | INFO    | B | A=5                          | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.208s
+2026-11-27 15:33:15,336 | INFO    | B | A=5                          | qaoa                 | r=2 | feasible=True  | cost=6       | t=0.213s
+2026-11-27 15:33:15,337 | INFO    | B | A=20                         | brute_force          | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:15,337 | INFO    | B | A=20                         | hungarian            | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:15,523 | INFO    | B | A=20                         | simulated_annealing  | r=0 | feasible=True  | cost=6       | t=0.185s
+2026-11-27 15:33:15,705 | INFO    | B | A=20                         | simulated_annealing  | r=1 | feasible=True  | cost=6       | t=0.183s
+2026-11-27 15:33:15,891 | INFO    | B | A=20                         | simulated_annealing  | r=2 | feasible=True  | cost=6       | t=0.186s
+2026-11-27 15:33:16,098 | INFO    | B | A=20                         | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.206s
+2026-11-27 15:33:16,310 | INFO    | B | A=20                         | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.212s
+2026-11-27 15:33:16,519 | INFO    | B | A=20                         | qaoa                 | r=2 | feasible=True  | cost=6       | t=0.209s
+2026-11-27 15:33:16,520 | INFO    | B | A=100                        | brute_force          | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:16,520 | INFO    | B | A=100                        | hungarian            | r=0 | feasible=True  | cost=6       | t=0.000s
+2026-11-27 15:33:16,703 | INFO    | B | A=100                        | simulated_annealing  | r=0 | feasible=True  | cost=6       | t=0.182s
+2026-11-27 15:33:16,886 | INFO    | B | A=100                        | simulated_annealing  | r=1 | feasible=True  | cost=6       | t=0.183s
+2026-11-27 15:33:17,071 | INFO    | B | A=100                        | simulated_annealing  | r=2 | feasible=True  | cost=6       | t=0.184s
+2026-11-27 15:33:17,282 | INFO    | B | A=100                        | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.211s
+2026-11-27 15:33:17,487 | INFO    | B | A=100                        | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.204s
+2026-11-27 15:33:17,689 | INFO    | B | A=100                        | qaoa                 | r=2 | feasible=True  | cost=6       | t=0.202s
+2026-11-27 15:33:17,689 | INFO    | === Experiment C ===
+2026-11-27 15:33:17,690 | INFO    | C | n=2                          | brute_force          | r=0 | feasible=True  | cost=5       | t=0.000s
+2026-11-27 15:33:17,690 | INFO    | C | n=2                          | hungarian            | r=0 | feasible=True  | cost=5       | t=0.000s
+2026-11-27 15:33:17,879 | INFO    | C | n=2                          | simulated_annealing  | r=0 | feasible=True  | cost=5       | t=0.188s
+2026-11-27 15:33:18,067 | INFO    | C | n=2                          | simulated_annealing  | r=1 | feasible=True  | cost=5       | t=0.188s
+2026-11-27 15:33:18,259 | INFO    | C | n=2                          | simulated_annealing  | r=2 | feasible=True  | cost=5       | t=0.192s
+2026-11-27 15:33:18,421 | INFO    | C | n=2                          | qaoa                 | r=0 | feasible=True  | cost=5       | t=0.161s
+2026-11-27 15:33:18,584 | INFO    | C | n=2                          | qaoa                 | r=1 | feasible=True  | cost=5       | t=0.163s
+2026-11-27 15:33:18,744 | INFO    | C | n=2                          | qaoa                 | r=2 | feasible=True  | cost=5       | t=0.160s
+2026-11-27 15:33:18,746 | INFO    | C | n=3                          | brute_force          | r=0 | feasible=True  | cost=13      | t=0.000s
+2026-11-27 15:33:18,747 | INFO    | C | n=3                          | hungarian            | r=0 | feasible=True  | cost=13      | t=0.000s
+2026-11-27 15:33:18,934 | INFO    | C | n=3                          | simulated_annealing  | r=0 | feasible=True  | cost=14      | t=0.188s
+2026-11-27 15:33:19,121 | INFO    | C | n=3                          | simulated_annealing  | r=1 | feasible=True  | cost=13      | t=0.186s
+2026-11-27 15:33:19,314 | INFO    | C | n=3                          | simulated_annealing  | r=2 | feasible=True  | cost=13      | t=0.193s
+2026-11-27 15:33:19,655 | INFO    | C | n=3                          | qaoa                 | r=0 | feasible=True  | cost=13      | t=0.341s
+2026-11-27 15:33:19,991 | INFO    | C | n=3                          | qaoa                 | r=1 | feasible=True  | cost=13      | t=0.336s
+2026-11-27 15:33:20,330 | INFO    | C | n=3                          | qaoa                 | r=2 | feasible=True  | cost=13      | t=0.338s
+2026-11-27 15:33:20,455 | INFO    | C | n=4                          | brute_force          | r=0 | feasible=True  | cost=14      | t=0.055s
+2026-11-27 15:33:20,455 | INFO    | C | n=4                          | hungarian            | r=0 | feasible=True  | cost=14      | t=0.000s
+2026-11-27 15:33:20,640 | INFO    | C | n=4                          | simulated_annealing  | r=0 | feasible=True  | cost=14      | t=0.185s
+2026-11-27 15:33:20,827 | INFO    | C | n=4                          | simulated_annealing  | r=1 | feasible=True  | cost=14      | t=0.187s
+2026-11-27 15:33:21,011 | INFO    | C | n=4                          | simulated_annealing  | r=2 | feasible=True  | cost=14      | t=0.183s
+2026-11-27 15:33:24,792 | INFO    | C | n=4                          | qaoa                 | r=0 | feasible=True  | cost=14      | t=3.780s
+2026-11-27 15:33:28,685 | INFO    | C | n=4                          | qaoa                 | r=1 | feasible=True  | cost=14      | t=3.892s
+2026-11-27 15:33:32,405 | INFO    | C | n=4                          | qaoa                 | r=2 | feasible=False | cost=n/a     | t=3.719s
+2026-11-27 15:33:32,405 | WARNING | C | n=5 SKIPPED: n=5 requires 25 qubits (2^25 = 33,554,432 statevector amplitudes, about 512 MiB for complex128) and 100 ZZ interactions per QAOA layer. This exceeds the configured 16-qubit statevector cap, so no n=5 quantum result is reported.
+2026-11-27 15:33:32,406 | INFO    | === Experiment D ===
+2026-11-27 15:33:32,633 | INFO    | D | p=1,shots=256                | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.227s
+2026-11-27 15:33:32,860 | INFO    | D | p=1,shots=256                | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.226s
+2026-11-27 15:33:33,096 | INFO    | D | p=1,shots=1024               | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.236s
+2026-11-27 15:33:33,363 | INFO    | D | p=1,shots=1024               | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.267s
+2026-11-27 15:33:33,606 | INFO    | D | p=1,shots=4096               | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.243s
+2026-11-27 15:33:33,848 | INFO    | D | p=1,shots=4096               | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.241s
+2026-11-27 15:33:34,180 | INFO    | D | p=2,shots=256                | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.332s
+2026-11-27 15:33:34,518 | INFO    | D | p=2,shots=256                | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.337s
+2026-11-27 15:33:34,851 | INFO    | D | p=2,shots=1024               | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.333s
+2026-11-27 15:33:35,185 | INFO    | D | p=2,shots=1024               | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.334s
+2026-11-27 15:33:35,534 | INFO    | D | p=2,shots=4096               | qaoa                 | r=0 | feasible=True  | cost=6       | t=0.348s
+2026-11-27 15:33:35,894 | INFO    | D | p=2,shots=4096               | qaoa                 | r=1 | feasible=True  | cost=6       | t=0.360s
+2026-11-27 15:33:35,896 | INFO    | Experiment A: 8 runs -> /home/user/Downloads/RobotQuantumDemo/robot-quantum-demo/results/raw/experiment_A.csv
+2026-11-27 15:33:35,903 | INFO    | Experiment B: 40 runs -> /home/user/Downloads/RobotQuantumDemo/robot-quantum-demo/results/raw/experiment_B.csv
+2026-11-27 15:33:35,907 | INFO    | Experiment C: 24 runs -> /home/user/Downloads/RobotQuantumDemo/robot-quantum-demo/results/raw/experiment_C.csv
+2026-11-27 15:33:35,910 | INFO    | Experiment D: 12 runs -> /home/user/Downloads/RobotQuantumDemo/robot-quantum-demo/results/raw/experiment_D.csv
+2026-11-27 15:33:38,647 | INFO    | Finished in 27.79s | manifest=/home/user/Downloads/RobotQuantumDemo/robot-quantum-demo/results/raw/run_manifest.json | report=/home/user/Downloads/RobotQuantumDemo/robot-quantum-demo/results/reports/experiment_summary.md

@@ -1,0 +1,11 @@
+{
+  "name": "example_3x3",
+  "description": "Built-in 3 robots / 3 tasks instance; optimal assignment cost is 6.",
+  "cost_matrix": [
+    [3, 6, 8],
+    [5, 2, 7],
+    [6, 4, 1]
+  ],
+  "penalty": 20.0,
+  "seed": 42
+}

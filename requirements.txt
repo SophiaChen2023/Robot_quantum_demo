@@ -1,0 +1,17 @@
+# Robot Quantum Optimization Demo - pinned runtime dependencies.
+#
+# These exact versions were installed and verified on Python 3.10.12 with
+# Qiskit 2.6.2 / qiskit-aer 0.17.2. Qiskit 2.6.2 REQUIRES numpy>=2.0, so
+# numpy 1.26.x cannot be used with this Qiskit release (pip reports
+# ResolutionImpossible). The full transitive freeze for this environment is
+# stored in results/raw/pip_freeze.txt.
+#
+# Install with:
+#   .venv/bin/python -m pip install -r requirements.txt
+
+numpy==2.2.6
+scipy==1.15.3
+matplotlib==3.10.9
+qiskit==2.6.2
+qiskit-aer==0.17.2
+pytest==8.3.5

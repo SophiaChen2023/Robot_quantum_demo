@@ -1,0 +1,13 @@
+[
+  {
+    "experiment": "C",
+    "setting": "n=5",
+    "solvers": [
+      "brute_force",
+      "hungarian",
+      "simulated_annealing",
+      "qaoa"
+    ],
+    "reason": "n=5 requires 25 qubits (2^25 = 33,554,432 statevector amplitudes, about 512 MiB for complex128) and 100 ZZ interactions per QAOA layer. This exceeds the configured 16-qubit statevector cap, so no n=5 quantum result is reported."
+  }
+]

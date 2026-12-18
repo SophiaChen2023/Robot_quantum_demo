@@ -1,0 +1,8 @@
+{
+  "num_states": 512,
+  "max_abs_error_original_vs_qubo": 0.0,
+  "max_abs_error_original_vs_ising": 0.0,
+  "qubo_offset": 120.0,
+  "ising_offset": 141.0,
+  "reference_optimal_cost": 6.0
+}

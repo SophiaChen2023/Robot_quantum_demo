@@ -1,0 +1,17 @@
+{
+  "name": "random_n2",
+  "cost_matrix": [
+    [
+      3.0,
+      7.0
+    ],
+    [
+      1.0,
+      2.0
+    ]
+  ],
+  "penalty": 20.0,
+  "generated_by": "experiments/run_benchmark.py experiment_C",
+  "instance_seed": 2024,
+  "rng": "numpy.random.default_rng(PCG64)"
+}
